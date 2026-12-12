@@ -1,0 +1,51 @@
+# --- dependencies and build output ---
+node_modules
+.next
+out
+.cache
+*.tsbuildinfo
+next-env.d.ts
+
+# --- generated per-site files (scripts/prepare-site.mjs) ---
+public/site
+public/_redirects
+public/_headers
+public/favicon.ico
+public/icon-*.png
+public/apple-touch-icon.png
+public/site.webmanifest
+src/styles/site-theme.css
+src/generated
+wrangler.generated.json
+wrangler.ops.generated.json
+
+# --- local Cloudflare state (local D1 databases live here) ---
+.wrangler
+
+# --- secrets: never commit (Worker secrets live in Cloudflare; see SECURITY.md) ---
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# --- personal data: lead exports and database files ---
+*.csv
+*.xlsx
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.db
+exports/
+lead-exports/
+
+# --- interrupted framework upgrades (scripts/framework.mjs) ---
+.all8/upgrade-in-progress.json
+
+# --- OS/editor noise ---
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+# Framework code, deployment settings, legal pages and business facts need the
+# framework owner's review. Routine content (sites/*/content/**) does not.
+/src/                       @mtmclennan
+/worker/                    @mtmclennan
+/scripts/                   @mtmclennan
+/.github/                   @mtmclennan
+/sites/*/site.json          @mtmclennan
+/sites/*/deploy.json        @mtmclennan
+/sites/*/theme.css          @mtmclennan
+/sites/*/content/legal/     @mtmclennan

@@ -1,0 +1,6 @@
+{
+  "name": "all8-d1-integration-test",
+  "main": "../../worker/src/index.ts",
+  "compatibility_date": "2026-12-12",
+  "d1_databases": [{ "binding": "DB", "database_name": "test-leads", "database_id": "local-test" }]
+}

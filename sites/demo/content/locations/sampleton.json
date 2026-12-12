@@ -1,0 +1,29 @@
+{
+  "slug": "sampleton",
+  "status": "published",
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "seo": {
+    "title": "Commercial Plumbing & Heating in Sampleton (Demo)",
+    "description": "DEMONSTRATION location page with genuinely local details, showing the framework's guard against doorway pages.",
+    "noindex": false
+  },
+  "updatedOn": "2026-12-12",
+  "name": "Sampleton",
+  "h1": "Commercial plumbing and heating in Sampleton",
+  "intro": "Demonstration: Harbourline's shop is in Sampleton, so most service calls here are same-week.",
+  "localDetails": "Demonstration local detail. Sampleton's older downtown buildings commonly have atmospheric-vented boilers in basement plant rooms with narrow stair access, which affects how replacement equipment is brought in. The (fictitious) municipality requires backflow test reports to be filed online within 14 days of the test. Most of our projects here are four- to eight-storey mixed-use buildings along the harbour.",
+  "region": {
+    "name": "Sampleton",
+    "type": "City"
+  },
+  "services": [
+    "boiler-replacement",
+    "backflow-testing"
+  ],
+  "projects": [
+    "office-tower-boiler"
+  ]
+}

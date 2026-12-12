@@ -1,0 +1,30 @@
+{
+  "slug": "property-management",
+  "status": "published",
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "seo": {
+    "title": "Plumbing & Heating for Property Managers (Demo)",
+    "description": "DEMONSTRATION industry page showing how services, projects and FAQs connect for property managers.",
+    "noindex": false
+  },
+  "updatedOn": "2026-12-12",
+  "name": "Property management",
+  "h1": "Plumbing and heating for property managers",
+  "intro": "Demonstration: planned replacements and compliance testing scheduled around tenants.",
+  "challenges": [
+    {
+      "title": "Tenant disruption",
+      "body": "Work must fit shutdown windows."
+    }
+  ],
+  "services": [
+    "boiler-replacement",
+    "backflow-testing"
+  ],
+  "projects": [
+    "office-tower-boiler"
+  ]
+}

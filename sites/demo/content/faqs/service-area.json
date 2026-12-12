@@ -1,0 +1,12 @@
+{
+  "id": "service-area",
+  "status": "published",
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "question": "Which areas does Harbourline serve?",
+  "answer": "Demonstration answer: Sampleton and Example County.",
+  "topics": [],
+  "order": 1
+}

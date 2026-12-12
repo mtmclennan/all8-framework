@@ -1,0 +1,14 @@
+{
+  "id": "emergency-calls",
+  "status": "published",
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "question": "Do you take emergency calls?",
+  "answer": "Demonstration answer: this demo business does not offer emergency service, so the emergency module is disabled.",
+  "topics": [
+    "boiler-replacement"
+  ],
+  "order": 2
+}

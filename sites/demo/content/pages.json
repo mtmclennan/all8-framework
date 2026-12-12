@@ -1,0 +1,80 @@
+{
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "home": {
+    "seo": {
+      "title": "Commercial Boiler & Backflow Services (Demo)",
+      "description": "DEMONSTRATION: a fictitious plumbing and heating contractor showing how the ALL8 framework renders a second, different business.",
+      "noindex": false
+    },
+    "h1": "Commercial boiler replacement and backflow testing in Sampleton",
+    "lede": "Demonstration content. Harbourline replaces commercial boilers and tests backflow preventers for property managers across Example County.",
+    "problems": [
+      {
+        "title": "A boiler is near end of life",
+        "body": "Frequent lockouts, rising fuel use or a failed inspection."
+      },
+      {
+        "title": "A backflow test is due",
+        "body": "Annual testing and municipal reporting deadlines."
+      }
+    ],
+    "reasons": [
+      {
+        "title": "Scheduled around tenants",
+        "body": "Shutdowns planned in agreed windows (demonstration)."
+      }
+    ],
+    "process": [
+      {
+        "title": "Site visit",
+        "body": "We assess the plant room."
+      },
+      {
+        "title": "Written scope",
+        "body": "You receive a scope and price."
+      },
+      {
+        "title": "Install and commission",
+        "body": "We install, test and hand over records."
+      }
+    ],
+    "finalCta": {
+      "heading": "Planning a replacement?",
+      "body": "Book a site visit (demonstration)."
+    }
+  },
+  "about": {
+    "seo": {
+      "title": "About Harbourline Mechanical (Demo)",
+      "description": "DEMONSTRATION about page for a fictitious contractor used to validate the ALL8 service-business framework.",
+      "noindex": false
+    },
+    "h1": "About Harbourline (demonstration)",
+    "body": "Harbourline Mechanical is **fictitious**. It exists to show that the framework separates business data from code."
+  },
+  "contact": {
+    "seo": {
+      "title": "Contact Harbourline Mechanical (Demo)",
+      "description": "DEMONSTRATION contact page. Forms on this demonstration site do not reach a real business.",
+      "noindex": false
+    },
+    "h1": "Contact Harbourline (demo)",
+    "intro": "Demonstration contact page."
+  },
+  "quote": {
+    "seo": {
+      "title": "Book a Service Call (Demo)",
+      "description": "DEMONSTRATION quote request page showing service-specific fields, consent and attribution capture.",
+      "noindex": false
+    },
+    "h1": "Book a service call",
+    "intro": "Demonstration quote form.",
+    "nextSteps": [
+      "We confirm details",
+      "We book a visit"
+    ]
+  }
+}

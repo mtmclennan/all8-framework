@@ -1,0 +1,13 @@
+{
+  "id": "demo-property-manager",
+  "status": "published",
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "quote": "DEMONSTRATION TESTIMONIAL — not a real customer. Shows how a permitted testimonial renders.",
+  "role": "Property manager (fictitious)",
+  "services": [
+    "boiler-replacement"
+  ]
+}

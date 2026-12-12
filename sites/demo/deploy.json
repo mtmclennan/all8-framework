@@ -1,0 +1,25 @@
+{
+  "workerName": "all8-demo-site",
+  "compatibilityDate": "2026-12-12",
+  "destinations": [
+    "email:internal",
+    "email:ack"
+  ],
+  "notifyEmailTo": "office@demo-mechanical.example",
+  "notifyEmailFrom": "web@demo-mechanical.example",
+  "production": {
+    "d1DatabaseId": "never-deployed-demo",
+    "rateLimitNamespaceId": "2201",
+    "retentionDays": 30
+  },
+  "preview": {
+    "d1DatabaseId": "local-demo",
+    "rateLimitNamespaceId": "2202",
+    "allowedHosts": [
+      "localhost:8787"
+    ],
+    "retentionDays": 7,
+    "uploadsBucket": "all8-demo-uploads",
+    "gtmContainerId": "GTM-TESTQA0"
+  }
+}

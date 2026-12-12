@@ -1,0 +1,51 @@
+{
+  "slug": "boiler-replacement-property-managers",
+  "status": "published",
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "seo": {
+    "title": "Boiler Replacement for Property Managers (Demo Campaign)",
+    "description": "DEMONSTRATION campaign landing page: focused message, one form, campaign tracking and noindex by default.",
+    "noindex": true
+  },
+  "updatedOn": "2026-12-12",
+  "campaignId": "demo_boiler_pm_q1",
+  "channel": "google-ads",
+  "targetService": "boiler-replacement",
+  "audience": "Commercial property managers",
+  "headline": "Replace a failing boiler without cold units (demo)",
+  "problem": "An ageing boiler and tenants who can't lose heat.",
+  "valueProposition": "Staged replacements that keep the building heated (demonstration).",
+  "benefits": [
+    {
+      "title": "Staged changeover",
+      "body": "One unit stays online."
+    },
+    {
+      "title": "Written scope",
+      "body": "Fixed scope before work begins."
+    }
+  ],
+  "proof": {
+    "testimonials": [
+      "demo-property-manager"
+    ],
+    "projects": [
+      "office-tower-boiler"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "How quickly can you visit the site?",
+      "answer": "Demonstration answer: usually within a week."
+    }
+  ],
+  "form": {
+    "formType": "assessment",
+    "submitLabel": "Request a site assessment"
+  },
+  "showPhone": true,
+  "variant": "a"
+}

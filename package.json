@@ -1,0 +1,58 @@
+{
+  "name": "all8-service-framework",
+  "version": "0.1.0-rc.2",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.19.0 || ^24.0.0"
+  },
+  "scripts": {
+    "prepare:site": "node scripts/prepare-site.mjs && node --no-warnings scripts/media.ts",
+    "dev": "npm run prepare:site && next dev",
+    "build": "npm run prepare:site && npm run validate:content && next build && node scripts/postbuild.mjs",
+    "validate:content": "node --no-warnings scripts/validate-content.ts",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p worker/tsconfig.json",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "worker:dev": "npm run deploy:config -- preview && wrangler dev -c wrangler.generated.json",
+    "new-site": "node scripts/new-site.mjs",
+    "deploy:config": "node --no-warnings scripts/deploy-config.ts",
+    "preflight": "node --no-warnings scripts/preflight.ts",
+    "deploy:preview": "npm run deploy:config -- preview && npm run preflight -- preview && wrangler deploy -c wrangler.generated.json",
+    "deploy:production": "npm run deploy:config -- production && npm run preflight -- production --remote && wrangler deploy -c wrangler.generated.json",
+    "tracking:spec": "node --no-warnings scripts/tracking-spec.ts",
+    "content:guard": "node scripts/content-guard.mjs",
+    "ops": "node --no-warnings scripts/ops.ts",
+    "framework": "node scripts/framework.mjs",
+    "release:check": "node scripts/release-check.mjs",
+    "live:check": "node --no-warnings scripts/live-check.ts",
+    "brevo:probe": "node --no-warnings scripts/brevo-probe.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/open-sans": "^5.3.1",
+    "clsx": "^2.1.1",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261210.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "postcss": "^8.5.35",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  }
+}

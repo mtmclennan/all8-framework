@@ -1,0 +1,20 @@
+{
+  "workerName": "example-co-site",
+  "compatibilityDate": "2026-12-12",
+  "destinations": ["email:internal"],
+  "notifyEmailTo": "office@example.com",
+  "notifyEmailFrom": "website@example.com",
+  "production": {
+    "d1DatabaseId": "REPLACE_AFTER_wrangler_d1_create",
+    "rateLimitNamespaceId": "3001",
+    "turnstileSiteKey": "REPLACE",
+    "routes": [{ "pattern": "www.example.com", "custom_domain": true }],
+    "retentionDays": 730
+  },
+  "preview": {
+    "d1DatabaseId": "REPLACE_AFTER_wrangler_d1_create",
+    "rateLimitNamespaceId": "3002",
+    "allowedHosts": ["example-co-site-preview.replace-subdomain.workers.dev", "localhost:8787"],
+    "retentionDays": 30
+  }
+}

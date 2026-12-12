@@ -1,0 +1,47 @@
+{
+  "slug": "office-tower-boiler",
+  "status": "published",
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "seo": {
+    "title": "Office Building Boiler Replacement Case Study (Demo)",
+    "description": "DEMONSTRATION case study showing the project template: challenge, work performed, constraints and outcome.",
+    "noindex": false
+  },
+  "updatedOn": "2026-12-12",
+  "title": "Boiler replacement in an occupied office building (demo)",
+  "summary": "Demonstration project: two ageing boilers replaced with condensing units while the building stayed occupied.",
+  "industry": "property-management",
+  "challenge": "The building had to stay heated during the changeover.",
+  "requirements": [
+    "Keep one boiler online at all times"
+  ],
+  "workPerformed": [
+    "Staged removal of two boilers",
+    "New venting",
+    "Controls integration"
+  ],
+  "equipment": [
+    "Condensing boilers (demo)"
+  ],
+  "constraints": [
+    "Freight elevator access only after 6 pm"
+  ],
+  "outcome": "Demonstration outcome text — the real template only publishes confirmed results.",
+  "images": [
+    {
+      "src": "/site/images/plant-room.jpg",
+      "alt": "Illustration of a replaced boiler plant room (demonstration)",
+      "width": 2400,
+      "height": 1500,
+      "rightsCleared": true
+    }
+  ],
+  "services": [
+    "boiler-replacement"
+  ],
+  "testimonial": "demo-property-manager",
+  "publishedOn": "2026-12-12"
+}

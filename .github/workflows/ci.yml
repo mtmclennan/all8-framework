@@ -1,0 +1,56 @@
+# Untrusted validation: runs for every pull request (including forks) and push to main.
+# No secrets, no deployment, read-only token. Privileged deploys live in deploy-*.yml.
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      # Actions are pinned to full commit SHAs (tags can be moved); the comment names the release.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: { persist-credentials: false, fetch-depth: 0 }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with: { node-version-file: .nvmrc, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - name: Production dependency audit
+        run: npm audit --omit=dev --audit-level=moderate
+      - name: Framework integrity
+        run: |
+          if [ -f .all8/framework.json ]; then
+            npm run framework -- status || echo "::warning::Framework files were changed locally; the next upgrade will be blocked (UPGRADE_GUIDE.md)."
+          else
+            npm run release:check
+          fi
+      - name: Content review summary
+        if: github.event_name == 'pull_request'
+        run: npm run content:guard
+        env:
+          BASE_REF: ${{ github.base_ref }}
+      - name: Preview builds (every site pack)
+        run: |
+          for s in $(ls sites); do
+            [ -f "sites/$s/site.json" ] || continue
+            echo "::group::$s"
+            SITE_ID=$s DEPLOYMENT_ENV=preview npm run build
+            echo "::endgroup::"
+          done
+      - name: Worker bundle (dry run, no credentials)
+        run: |
+          SITE_ID=$(ls sites | grep -v '^demo$' | head -1); SITE_ID=${SITE_ID:-demo}
+          SITE_ID=$SITE_ID npm run deploy:config -- preview
+          npx wrangler deploy --dry-run -c wrangler.generated.json --outdir /tmp/worker

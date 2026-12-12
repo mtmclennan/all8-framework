@@ -1,0 +1,19 @@
+/* DEMO theme — deliberately different from the scaffold default to prove theme isolation. */
+@theme {
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-heading: Georgia, "Times New Roman", serif;
+  --color-brand: #0E4D64;
+  --color-brand-strong: #0A3A4B;
+  --color-brand-bright: #F2A541;
+  --color-brand-mid: #1B6F8C;
+  --color-action: #0E4D64;
+  --color-action-strong: #0A3A4B;
+  --color-ink: #14212B;
+  --color-ink-muted: #44525C;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F1F5F7;
+  --color-surface-dark: #0B2B38;
+  --color-on-dark: #FFFFFF;
+  --color-border: #D3DDE2;
+  --radius-card: 1rem;
+}

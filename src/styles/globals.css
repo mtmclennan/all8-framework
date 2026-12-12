@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import "./site-theme.css";
+
+@source "../";
+
+@layer base {
+  html { color: var(--color-ink); background: var(--color-surface); font-family: var(--font-sans); -webkit-text-size-adjust: 100%; }
+  body { overflow-wrap: break-word; }
+  /* Single-column grids shrink to the viewport instead of growing to their widest word (large text settings). Utilities override this. */
+  :where(.grid) { grid-template-columns: minmax(0, 1fr); }
+  /* Returning visitors with a stored decision: hide the server-rendered notice before first paint. */
+  [data-consent-decided] [data-privacy-notice] { display: none; }
+  h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--color-ink); line-height: 1.15; text-wrap: balance; }
+  :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 3px; border-radius: 2px; }
+  .on-dark :focus-visible { outline-color: var(--color-brand-bright); }
+  a { text-underline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+}
+
+@utility container-site { width: 100%; max-width: 72rem; margin-inline: auto; padding-inline: 1.25rem; @media (width >= 48rem) { padding-inline: 2rem; } }
+@utility section-y { padding-block: 3.5rem; @media (width >= 48rem) { padding-block: 5rem; } }
+
+@layer components {
+  .btn { display: inline-flex; text-align: center; overflow-wrap: anywhere; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; padding: .75rem 1.25rem; border-radius: .375rem; font-weight: 600; text-decoration: none; transition: background-color .15s, color .15s, border-color .15s; }
+  .btn-primary { background: var(--color-action); color: #fff; }
+  .btn-primary:hover { background: var(--color-action-strong); }
+  .btn-secondary { border: 2px solid currentColor; color: var(--color-brand-strong); background: transparent; }
+  .btn-secondary:hover { background: var(--color-surface-alt); }
+  .on-dark .btn-secondary { color: var(--color-on-dark); }
+  .on-dark .btn-secondary:hover { background: rgb(255 255 255 / .1); }
+  .card { border: 1px solid var(--color-border); border-radius: var(--radius-card); background: var(--color-surface); color: var(--color-ink); padding: 1.5rem; }
+  .card h3, .card h2 { color: var(--color-ink); }
+  [data-cards="elevated"] .card { border-color: transparent; box-shadow: 0 1px 2px rgb(0 0 0 / .06), 0 6px 20px rgb(0 0 0 / .07); }
+  [data-cards="flat"] .card { border-color: transparent; background: var(--color-surface-alt); }
+  [data-cards="flat"] .bg-\[var\(--color-surface-alt\)\] .card, .on-dark .card { background: var(--color-surface); }
+  .card-link { display: block; text-decoration: none; transition: border-color .15s, box-shadow .15s; }
+  .card-link:hover { border-color: var(--color-brand); box-shadow: 0 4px 16px rgb(0 0 0 / .06); }
+  .eyebrow { font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; font-weight: 700; color: var(--color-brand-strong); }
+  .field { display: block; width: 100%; min-height: 44px; border: 1px solid #8A8F87; border-radius: .375rem; padding: .625rem .75rem; background: #fff; color: var(--color-ink); }
+  .field[aria-invalid="true"] { border-color: #B3261E; border-width: 2px; }
+  .label { display: block; font-weight: 600; margin-bottom: .375rem; }
+  .help { font-size: .875rem; color: var(--color-ink-muted); }
+  .error-text { font-size: .875rem; color: #B3261E; font-weight: 600; margin-top: .375rem; }
+}

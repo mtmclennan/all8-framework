@@ -1,0 +1,100 @@
+{
+  "slug": "boiler-replacement",
+  "status": "published",
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "seo": {
+    "title": "Boiler replacement for Commercial Buildings (Demo)",
+    "description": "DEMONSTRATION service page: boiler replacement for commercial property managers in the fictitious town of Sampleton.",
+    "noindex": false
+  },
+  "updatedOn": "2026-12-12",
+  "name": "Boiler replacement",
+  "intent": {
+    "audience": "Commercial property managers",
+    "searchIntent": "Boiler replacement contractor"
+  },
+  "h1": "Boiler replacement for commercial buildings",
+  "intro": "Demonstration: Harbourline provides boiler replacement for commercial and multi-residential buildings in Sampleton and Example County.",
+  "heroImage": {
+    "src": "/site/images/plant-room.jpg",
+    "alt": "Illustration of a commercial boiler plant room (demonstration)",
+    "width": 2400,
+    "height": 1500,
+    "rightsCleared": true
+  },
+  "gallery": [
+    {
+      "src": "/site/images/boiler-install.jpg",
+      "alt": "Illustration of a boiler installation in progress (demonstration)",
+      "width": 2400,
+      "height": 1500,
+      "rightsCleared": true
+    }
+  ],
+  "problems": [
+    {
+      "title": "Repeated lockouts",
+      "body": "Ageing controls and heat exchangers."
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "Like-for-like and high-efficiency upgrades",
+      "body": "Condensing boiler replacements with new controls."
+    }
+  ],
+  "included": [
+    "Removal and disposal of the old boiler",
+    "Venting and gas piping changes",
+    "Commissioning and combustion test"
+  ],
+  "notIncluded": [
+    "Asbestos abatement (quoted separately by a licensed contractor)"
+  ],
+  "process": [
+    {
+      "title": "Survey",
+      "body": "Load and venting review."
+    },
+    {
+      "title": "Install",
+      "body": "Scheduled shutdown."
+    }
+  ],
+  "costFactors": [
+    "Boiler size and venting",
+    "Access to the plant room"
+  ],
+  "durationFactors": [
+    "Equipment lead times"
+  ],
+  "quoteChecklist": [
+    "Boiler nameplate photo",
+    "Building size"
+  ],
+  "faqs": [
+    {
+      "question": "How long is the heat off during a boiler replacement?",
+      "answer": "Demonstration answer: usually one to three days, scheduled in advance."
+    }
+  ],
+  "industries": [
+    "property-management"
+  ],
+  "locations": [
+    "sampleton"
+  ],
+  "projects": [
+    "office-tower-boiler"
+  ],
+  "testimonials": [
+    "demo-property-manager"
+  ],
+  "related": [
+    "backflow-testing"
+  ],
+  "order": 10
+}

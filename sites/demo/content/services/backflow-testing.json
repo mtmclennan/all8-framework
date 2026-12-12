@@ -1,0 +1,35 @@
+{
+  "slug": "backflow-testing",
+  "status": "published",
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "seo": {
+    "title": "Backflow testing for Commercial Buildings (Demo)",
+    "description": "DEMONSTRATION service page: backflow testing for commercial property managers in the fictitious town of Sampleton.",
+    "noindex": false
+  },
+  "updatedOn": "2026-12-12",
+  "name": "Backflow testing",
+  "intent": {
+    "audience": "Commercial property managers",
+    "searchIntent": "Backflow testing contractor"
+  },
+  "h1": "Backflow testing for commercial buildings",
+  "intro": "Demonstration: Harbourline provides backflow testing for commercial and multi-residential buildings in Sampleton and Example County.",
+  "included": [
+    "Annual test",
+    "Municipal report submission"
+  ],
+  "faqs": [
+    {
+      "question": "How often must a backflow preventer be tested?",
+      "answer": "Demonstration answer: typically once a year, depending on the municipality."
+    }
+  ],
+  "related": [
+    "boiler-replacement"
+  ],
+  "order": 20
+}

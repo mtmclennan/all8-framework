@@ -1,0 +1,318 @@
+{
+  "id": "demo",
+  "demo": true,
+  "legalName": {
+    "value": "Harbourline Mechanical Ltd. (demonstration)",
+    "verification": {
+      "status": "unverified",
+      "source": "ALL8 demonstration data — fictitious business"
+    }
+  },
+  "publicName": "Harbourline Mechanical (Demo)",
+  "tagline": "Demonstration plumbing & heating contractor",
+  "description": "DEMONSTRATION DATA. Harbourline Mechanical is a fictitious plumbing and heating contractor used to prove the ALL8 framework can produce a different business from configuration alone.",
+  "canonicalOrigin": "https://demo-mechanical.example",
+  "brand": {
+    "logo": {
+      "src": "/site/brand/logo.svg",
+      "width": 240,
+      "height": 48,
+      "alt": "Harbourline Mechanical (demo)"
+    },
+    "icon": "/site/brand/icon.svg",
+    "themeColor": "#0E4D64",
+    "defaultOgImage": "/site/brand/og.svg"
+  },
+  "schemaType": "Plumber",
+  "contact": {
+    "phones": {
+      "value": [
+        {
+          "label": "Office",
+          "e164": "+15555550100",
+          "display": "555-555-0100",
+          "primary": true
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "source": "ALL8 demonstration data — fictitious business"
+      }
+    },
+    "emails": {
+      "value": [
+        {
+          "label": "Office",
+          "address": "office@demo-mechanical.example",
+          "primary": true
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "source": "ALL8 demonstration data — fictitious business"
+      }
+    },
+    "addresses": {
+      "value": [
+        {
+          "label": "Shop",
+          "streetAddress": "100 Example Street",
+          "addressLocality": "Sampleton",
+          "addressRegion": "ON",
+          "postalCode": "A1A 1A1",
+          "addressCountry": "CA",
+          "public": false
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "source": "ALL8 demonstration data — fictitious business"
+      }
+    },
+    "hours": {
+      "value": [
+        {
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "07:30",
+          "closes": "17:00"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "source": "ALL8 demonstration data — fictitious business"
+      }
+    }
+  },
+  "serviceArea": {
+    "value": {
+      "summary": "Sampleton and the surrounding county (demonstration)",
+      "regions": [
+        {
+          "name": "Sampleton",
+          "type": "City"
+        },
+        {
+          "name": "Example County",
+          "type": "AdministrativeArea"
+        }
+      ]
+    },
+    "verification": {
+      "status": "unverified",
+      "source": "ALL8 demonstration data — fictitious business"
+    }
+  },
+  "credentials": [
+    {
+      "name": "Demonstration licence",
+      "kind": "license",
+      "detail": "Fictitious — shows how verified credentials render",
+      "verification": {
+        "status": "unverified",
+        "source": "ALL8 demonstration data — fictitious business"
+      }
+    }
+  ],
+  "storefronts": [],
+  "conversion": {
+    "primary": {
+      "id": "book_service",
+      "label": "Book a Service Call",
+      "href": "/request-a-quote",
+      "kind": "quote"
+    },
+    "secondary": {
+      "id": "call",
+      "label": "Call 555-555-0100",
+      "href": "tel:+15555550100",
+      "kind": "call"
+    },
+    "phoneCtaLabel": "Call",
+    "stickyMobileBar": true
+  },
+  "navigation": {
+    "main": [
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Industries",
+        "href": "/industries"
+      },
+      {
+        "label": "Projects",
+        "href": "/projects"
+      },
+      {
+        "label": "Service Areas",
+        "href": "/service-areas"
+      },
+      {
+        "label": "Resources",
+        "href": "/resources"
+      },
+      {
+        "label": "FAQ",
+        "href": "/faq"
+      }
+    ],
+    "footer": [
+      {
+        "title": "Company",
+        "links": [
+          {
+            "label": "About",
+            "href": "/about"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ]
+      },
+      {
+        "title": "Legal",
+        "links": [
+          {
+            "label": "Privacy",
+            "href": "/privacy"
+          },
+          {
+            "label": "Accessibility",
+            "href": "/accessibility"
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "services": true,
+    "industries": true,
+    "projects": true,
+    "locations": true,
+    "articles": true,
+    "faq": true,
+    "landingPages": true,
+    "emergencyServices": false
+  },
+  "seo": {
+    "titleTemplate": "%s | Harbourline (Demo)",
+    "searchVerification": {},
+    "aiCrawlers": {
+      "allowSearch": true,
+      "allowTraining": false
+    },
+    "llmsTxt": true
+  },
+  "privacy": {
+    "model": "opt-in",
+    "googleConsentMode": "basic",
+    "consentMaxAgeDays": 365,
+    "respectGpc": true,
+    "jurisdictionPreset": "ca-on"
+  },
+  "analytics": {
+    "gtmContainerId": "GTM-DEMO000",
+    "attributionStorageDays": 30
+  },
+  "forms": {
+    "endpoint": "/api/leads",
+    "privacyNote": "Demonstration form. Submissions on this demo are not delivered to any business.",
+    "services": [
+      {
+        "value": "boiler-replacement",
+        "label": "Boiler replacement"
+      },
+      {
+        "value": "backflow-testing",
+        "label": "Backflow testing"
+      },
+      {
+        "value": "other",
+        "label": "Something else"
+      }
+    ],
+    "definitions": {
+      "quote": {
+        "fields": {
+          "phone": "required",
+          "siteLocation": "required",
+          "uploads": "optional"
+        },
+        "custom": [
+          {
+            "key": "buildingType",
+            "label": "Building type",
+            "type": "select",
+            "required": true,
+            "options": [
+              "Office",
+              "Multi-residential",
+              "Retail",
+              "Industrial"
+            ]
+          },
+          {
+            "key": "boilerAge",
+            "label": "Approximate boiler age (years)",
+            "type": "number",
+            "required": false
+          }
+        ]
+      },
+      "callback": {
+        "fields": {
+          "phone": "required",
+          "company": "hidden"
+        }
+      }
+    },
+    "acknowledgment": {
+      "subject": "We received your request (demo)",
+      "paragraphs": [
+        "Hi {{name}}, this is a demonstration acknowledgment from a fictitious business.",
+        "A real business would explain when it will reply."
+      ],
+      "signature": "Harbourline Mechanical (demo)",
+      "maxPerRecipientPerDay": 1,
+      "verification": {
+        "status": "unverified",
+        "source": "ALL8 demonstration data — fictitious business"
+      }
+    }
+  },
+  "uploads": {
+    "mode": "documents",
+    "maxFiles": 5,
+    "maxMb": 10,
+    "maxMegapixels": 40
+  },
+  "layout": {
+    "hero": "stacked",
+    "cards": "elevated",
+    "headerStyle": "dark",
+    "homeSections": [
+      "services",
+      "proof",
+      "process",
+      "projects",
+      "industries",
+      "testimonials",
+      "faq",
+      "coverage",
+      "problems",
+      "reasons"
+    ]
+  },
+  "legal": {
+    "privacyContactEmail": "privacy@demo-mechanical.example",
+    "jurisdiction": "Ontario, Canada (demonstration)"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "redirects": [
+    {
+      "from": "/old-boilers",
+      "to": "/services/boiler-replacement"
+    }
+  ],
+  "gone": [
+    "/discontinued-offer"
+  ]
+}

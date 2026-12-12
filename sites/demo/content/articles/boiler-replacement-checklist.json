@@ -1,0 +1,22 @@
+{
+  "slug": "boiler-replacement-checklist",
+  "status": "published",
+  "verification": {
+    "status": "unverified",
+    "source": "ALL8 demonstration data — fictitious business"
+  },
+  "seo": {
+    "title": "Commercial Boiler Replacement Planning Checklist (Demo)",
+    "description": "DEMONSTRATION article showing the article template with related services, FAQs and structured data.",
+    "noindex": false
+  },
+  "updatedOn": "2026-12-12",
+  "title": "Commercial boiler replacement planning checklist (demo)",
+  "excerpt": "Demonstration article: what to gather before asking for a commercial boiler replacement quote.",
+  "body": "## Before you call\n\nDemonstration body text. Gather the **nameplate details**, recent service records and the building's heating load.\n\n## Questions to ask\n\n- Can the work be staged?\n- What venting changes are needed?\n\n| Item | Why it matters |\n| --- | --- |\n| Nameplate photo | Confirms capacity |\n| Access route | Affects rigging |\n\nRead more about our [boiler replacement service](/services/boiler-replacement).",
+  "publishedOn": "2026-12-12",
+  "relatedServices": [
+    "boiler-replacement"
+  ],
+  "faqs": []
+}
